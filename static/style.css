@@ -1,0 +1,25 @@
+body {
+    background: linear-gradient(rgb(126, 125, 125),rgb(54, 54, 55));
+    min-height: 100vh;
+
+    padding: 20px;
+    text-align:center;
+}
+h1 {
+    color: rgb(33, 25, 103);
+}
+textarea {
+color: black;
+}
+button {
+border-radius: 10px;
+background: rgb(84, 91, 118);
+border:2 px solid black;
+padding: 20px;
+}
+
+button:hover {
+transform: scale(1.2);
+background: rgb(138, 150, 239);
+
+}
